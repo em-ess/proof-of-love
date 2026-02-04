@@ -1,0 +1,56 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Counter from '../components/Counter';
+---
+
+<Layout title="Proof of Love">
+  <main>
+    <h1>Proof of Love</h1>
+    <p>A lightweight personal PWA built with Astro.</p>
+
+    <section class="demo">
+      <h2>Interactive Island</h2>
+      <Counter client:load />
+    </section>
+
+    <section class="info">
+      <h2>PWA Ready</h2>
+      <p>This app can be installed on your device. Look for the install prompt in your browser.</p>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  main {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  p {
+    color: var(--color-text);
+    opacity: 0.8;
+    line-height: 1.6;
+  }
+
+  section {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background: color-mix(in srgb, var(--color-text) 5%, transparent);
+  }
+
+  .demo {
+    text-align: center;
+  }
+</style>
